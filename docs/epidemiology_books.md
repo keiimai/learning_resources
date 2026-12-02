@@ -32,4 +32,4 @@
 ### [Causal Inference: What If](https://miguelhernan.org/whatifbook)
 著者のWebサイトで本文のPDFが無料で公開されています。
 
-### [因果推論の計量経済学](https://www.nippyo.co.jp/shop/book/9359.html)
+### [因果推論の計量経済学](https://keisemi.github.io/nippyo/books/?book=54043)

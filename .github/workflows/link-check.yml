@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
 
       # 403・429 は自動アクセスの拒否・制限で、ブラウザでは開けるため正常として扱う
+      # gakujutsu.co.jp は日本からは開けるが、GitHub の海外のサーバーからは応答がないため確認から外す
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
@@ -23,6 +24,7 @@ jobs:
             --max-retries 3
             --timeout 30
             --accept '200..=299,403,429'
+            --exclude 'gakujutsu\.co\.jp'
             --user-agent 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15'
             'docs/**/*.md'
             README.md
